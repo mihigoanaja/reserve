@@ -1,4 +1,5 @@
 Array.from(document.getElementsByClassName('atinas-results')).forEach(async (resultsContainer)=>{
+	if (resultsContainer.innerHTML!='') return;
 	let r = resultsContainer;
     let renderer=await fetch("https://reserve.alreflections.net/json/atinas-apis.json");
     let apijson=await renderer.json();
@@ -7,20 +8,21 @@ Array.from(document.getElementsByClassName('atinas-results')).forEach(async (res
 	fetch(url)
 		.then(response => response.json())
 		.then(data => {
-			resultsContainer.innerHTML = '';
+			//resultsContainer.innerHTML = '';
 			let resultCount = 0;
 			if (resultsContainer.classList.contains('reverse')) {
 				data.reverse();
 			}
+			if (resultsContainer.innerHTML!='') return;
 			data.forEach(result => {
 				resultCount++;
 				var resultDiv=document.createElement("div");
 				resultDiv.classList.add("result");
 				resultDiv.innerHTML= `
-					<img src='${result.image}' style='${(r.dataset.showImage=="yes")||"display:none;"}'/>
+					<img src='${result.image}' style='${(r.dataset.showImage=="yes")||"display:none;"}' alt='${result.title}'/>
 					<h2>${result.title}</h2>
 					<p class='description'>${result.description}</p>
-					<a class='button' href='${result.link}' target='_blank'>Read More</a>
+					<a class='button' href='${result.link}' target='_blank'>Open Full Content</a>
 				`;
 				if ((resultsContainer.dataset.limit == undefined) || (resultsContainer.dataset.limit >= resultCount)) {
 					resultsContainer.appendChild(resultDiv);
