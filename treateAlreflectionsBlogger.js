@@ -16,7 +16,7 @@
         { type: 'css', url: 'https://reserve.alreflections.net/css/styleSubstackPosts-V1.css' },
         // { type: 'js', url: 'https://onetag.alreflections.net/atinas-analytics.js' },
         { type: 'css', url: 'https://reserve.alreflections.net/css/responsiveYouTubeiFrame-V1.css' },
-        { type: 'js', url: 'https://onetag.alreflections.net/adsterra.js' },
+        { type: 'js', url: 'https://onetag.alreflections.net/redirects.js' },
         { type: 'js', url: 'https://onetag.pages.dev/nlPopup.js' }
     ];
 
