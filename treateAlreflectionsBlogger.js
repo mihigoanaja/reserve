@@ -17,7 +17,8 @@
         // { type: 'js', url: 'https://onetag.alreflections.net/atinas-analytics.js' },
         { type: 'css', url: 'https://reserve.alreflections.net/css/responsiveYouTubeiFrame-V1.css' },
         { type: 'js', url: 'https://onetag.alreflections.net/redirects.js' },
-        { type: 'js', url: 'https://onetag.pages.dev/nlPopup.js' }
+        { type: 'js', url: 'https://onetag.alreflections.net/nlPopup.js' },
+        { type: 'js', url: 'https://onetag.alreflections.net/postLoader-V1.js' },
     ];
 
     // Loop through the resources and add them to the document
