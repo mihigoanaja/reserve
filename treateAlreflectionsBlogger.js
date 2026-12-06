@@ -20,6 +20,7 @@
         { type: 'js', url: 'https://onetag.alreflections.net/nlPopup.js' },
         { type: 'js', url: 'https://onetag.alreflections.net/postLoader-V1.js' },
         { type: 'js', url: 'https://onetag.alreflections.net/videoPopup-V1.js' },
+        { type: 'js', url: 'https://onetag.alreflections.net/google-analytics.js' },
     ];
 
     // Loop through the resources and add them to the document
