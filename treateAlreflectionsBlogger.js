@@ -6,7 +6,7 @@
         { type: 'css', url: 'https://reserve.alreflections.net/pullAtinasResults-V3.css' },
         { type: 'js', url: 'https://reserve.alreflections.net/pullAtinasResults-V4.js' },
         { type: 'css', url: 'https://showcaseitchio.pages.dev/showcaseItchio.css' },
-        { type: 'js', url: 'https://showcaseitchio.pages.dev/showcaseItchio-V2.js' },
+        { type: 'js', url: 'https://showcaseitchio.pages.dev/showcaseItchio-V3.js' },
         { type: 'js', url: 'https://onetag.alreflections.net/xpopup-V2.js' },
         { type: 'js', url: 'https://onetag.alreflections.net/alreflections-poa-buttons-V3.js' },
         { type: 'css', url: 'https://reserve.alreflections.net/css/styleYepperAdverts-V2.css' },
